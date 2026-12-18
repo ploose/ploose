@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Creating bugs since 2016<br>📚 I'm currently learning TensorFlow and Pytorch<br>🎯 Goals: Dedicate more time into AI topics</p>
+<p align="left">✨ Creating bugs since 2016<br>🎯 Goals: Dedicate more time into AI topics</p>
 
 ###
 
